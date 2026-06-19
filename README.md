@@ -1,4 +1,4 @@
-# Akash Jain — Portfolio
+# Shinjani Goyal — Portfolio
 
 This repository contains a responsive portfolio website and a print-friendly resume page.
 
