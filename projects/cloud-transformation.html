@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Healthcare Cloud Transformation | Shinjani Goyal</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <style>
+    body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    .print-actions { display:flex; gap:12px; justify-content:flex-end; margin:16px 0; }
+    @media print { .print-actions { display:none; } }
+    .content-section { margin: 24px 0; line-height: 1.6; color: #e2e8f0; }
+    .content-section h2 { font-size: 1.5rem; font-weight: bold; margin: 20px 0 12px; color: #3b82f6; }
+    .content-section p { margin: 12px 0; }
+    .content-section ul { margin: 12px 0; padding-left: 20px; }
+    .content-section li { margin: 8px 0; }
+  </style>
+</head>
+<body class="bg-[#0f172a] text-slate-200">
+  <div class="resume-sheet">
+    <div class="print-actions no-print">
+      <a href="../index.html" class="badge">Back to Portfolio</a>
+      <button onclick="window.print()" class="badge">Print / Save as PDF</button>
+    </div>
+
+    <header class="resume-header">
+      <div>
+        <div class="resume-name">Healthcare Cloud Transformation</div>
+        <div class="resume-contact">Legacy to SaaS migration program across 10+ payer platforms</div>
+      </div>
+      <div class="text-right muted">Deep Dive Case Study</div>
+    </header>
+
+    <div class="content-section">
+      <h2>Strategic Initiative</h2>
+      <p>Led comprehensive cloud migration program transforming legacy on-premises healthcare platforms into modern AWS/Azure SaaS solutions. Directed 10+ concurrent migrations totaling $150M+ technology investment, reducing infrastructure costs by 30% and accelerating feature delivery.</p>
+    </div>
+
+    <div class="content-section">
+      <h2>Business Drivers</h2>
+      <ul>
+        <li>Legacy systems approaching end-of-life; expensive to maintain</li>
+        <li>Scalability constraints preventing rapid feature deployment</li>
+        <li>High capital costs for data center infrastructure</li>
+        <li>Need for compliance flexibility across different regulatory regimes (federal, state, regional)</li>
+        <li>Competition from cloud-native interoperability platforms</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Migration Methodology</h2>
+      <p><strong>Assessment Phase:</strong></p>
+      <ul>
+        <li>Cataloged all systems, dependencies, and workloads</li>
+        <li>Identified critical data and compliance requirements</li>
+        <li>Evaluated cloud platforms (AWS vs. Azure) based on existing tooling and regulatory needs</li>
+        <li>Created detailed ROI analysis and risk mitigation strategies</li>
+      </ul>
+      <p><strong>Architecture Design:</strong></p>
+      <ul>
+        <li>Multi-tenant SaaS architecture with data isolation per customer</li>
+        <li>Microservices decomposition of monolithic systems</li>
+        <li>Infrastructure-as-Code (Terraform) for reproducible deployments</li>
+        <li>Event-driven data pipelines using AWS Kinesis or Azure Event Hubs</li>
+      </ul>
+      <p><strong>Execution:</strong></p>
+      <ul>
+        <li>Pilot migrations with 2 low-risk customers</li>
+        <li>Refined processes based on lessons learned</li>
+        <li>Wave-based migrations (3-4 customers per month) to manage risk</li>
+        <li>Parallel run periods (1-2 weeks) for validation before cutover</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Cloud Architecture</h2>
+      <p><strong>AWS Stack:</strong></p>
+      <ul>
+        <li>ECS/Kubernetes for containerized application workloads</li>
+        <li>RDS Multi-AZ for high-availability databases (MySQL, PostgreSQL)</li>
+        <li>VPC with private subnets, NLB for load balancing</li>
+        <li>S3 with encryption for sensitive health data storage</li>
+        <li>KMS for key management and encryption at rest</li>
+        <li>CloudWatch and X-Ray for monitoring and troubleshooting</li>
+        <li>Backup strategies with cross-region replication for disaster recovery</li>
+      </ul>
+      <p><strong>Security & Compliance:</strong></p>
+      <ul>
+        <li>HIPAA-aligned configurations with business associate agreements</li>
+        <li>Encryption in transit (TLS 1.3) and at rest (AES-256)</li>
+        <li>Identity and access management (IAM) with least-privilege principles</li>
+        <li>Audit logging and compliance monitoring (CloudTrail, Config)</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Key Achievements</h2>
+      <ul>
+        <li><strong>10+ migrations completed</strong> with zero unplanned downtime</li>
+        <li><strong>30% reduction in infrastructure costs</strong> through elimination of on-premises data centers</li>
+        <li><strong>20% improvement in deployment velocity</strong> — feature releases accelerated from quarterly to bi-weekly</li>
+        <li><strong>99.99% uptime SLA</strong> achieved through multi-AZ, multi-region architectures</li>
+        <li><strong>60+ professionals trained</strong> on cloud operations, monitoring, and incident response</li>
+        <li><strong>Standardized runbooks</strong> and automation reducing operational toil by 40%</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Challenges & Solutions</h2>
+      <p><strong>Data Migration at Scale:</strong> Migrated terabytes of healthcare data with zero data loss using AWS DMS, validating row counts and checksums for critical tables.</p>
+      <p><strong>Compliance Complexity:</strong> Worked with compliance teams to ensure HIPAA audit trails, encryption, and access controls met CMS and state regulator expectations.</p>
+      <p><strong>Organizational Change:</strong> Conducted extensive training and change management to upskill operations teams on cloud-native monitoring and incident response.</p>
+      <p><strong>Cost Optimization:</strong> Implemented reserved instances and spot pricing strategies to maintain cloud cost efficiency as workloads scaled.</p>
+    </div>
+
+    <div class="content-section">
+      <h2>Business Outcomes</h2>
+      <ul>
+        <li>Enabled rapid product innovation and feature deployment</li>
+        <li>Improved customer satisfaction through reduced outages and faster issue resolution</li>
+        <li>Positioned company as modern, scalable platform — key differentiator in RFP wins</li>
+        <li>Supported aggressive expansion into new markets and customer segments</li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>

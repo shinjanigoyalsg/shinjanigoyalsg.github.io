@@ -1,0 +1,248 @@
+\documentclass[10pt,letterpaper]{article}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% GEOMETRY - Optimized for ATS and readability
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\geometry{paperheight=11in,paperwidth=8.5in,left=0.35in,right=0.35in,top=0.2in,bottom=0.35in}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PACKAGES
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[default]{lato}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{hyperref}
+
+% Remove page numbers
+\pagestyle{empty}
+
+% Remove extra spacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Hyperlink setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    pdfborder={0 0 0}
+}
+
+% Optimize list spacing
+\setlist{nosep, leftmargin=*, after=\vspace{2pt}, itemsep=1pt, topsep=2pt}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% CUSTOM SECTION FORMATTING
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\titleformat{\section}
+  {\normalsize\bfseries\uppercase}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+
+\titleformat{\subsection}
+  {\small\bfseries}
+  {}
+  {0em}
+  {}
+\titlespacing*{\subsection}{0pt}{3pt}{1pt}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% CUSTOM FORMATTING COMMANDS - Standalone Resume Template
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Header: Name
+\newcommand{\resumename}[1]{%
+  \begin{center}
+    \textbf{\LARGE #1}
+  \end{center}
+  \vspace{-15pt}
+}
+
+% Header: Contact Information
+\newcommand{\contact}[1]{%
+  \begin{center}
+    \small #1
+  \end{center}
+  \vspace{-12pt}
+}
+
+% Contact helpers
+\newcommand{\emaillink}[1]{\href{mailto:#1}{#1}}
+\newcommand{\phonenum}[1]{#1}
+\newcommand{\loc}[1]{#1}
+\newcommand{\linkedinlink}[1]{\href{https://#1}{#1}}
+
+% Section header with underline
+\newcommand{\resumesection}[1]{%
+  \section*{#1}
+  \vspace{4pt}
+}
+
+% Job/Education entry: Title, Subtitle, Date, Location
+\newcommand{\resumeentry}[4]{%
+  \subsection*{\textbf{#1}}
+  \vspace{-2pt}
+  {\small\textit{#3} \hfill #4}
+  \vspace{1pt}
+}
+
+% Vertical spacing between entries
+\newcommand{\entryspace}{%
+  \vspace{0pt}
+}
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% HEADER
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\resumename{SHINJANI GOYAL}
+
+\contact{
+  \emaillink{shinjanigoyalsg@gmail.com} | 
+  \phonenum{(+1) 425-615-4767} | 
+  \loc{Folsom, CA, USA} | 
+  \linkedinlink{linkedin.com/in/shinjani-goyal}
+}
+
+%\vspace{4pt}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROFESSIONAL SUMMARY
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\resumesection{Professional Summary}
+{\small
+Senior Director with 13+ years of expertise in healthcare technology, specializing in payer platform implementations, cloud transformation, and CMS Interop compliance. Proven track record managing \$35M+ portfolios and leading 60+ cross-functional teams to deliver enterprise-scale FHIR/EDI solutions. Expert in architecting AWS/Azure SaaS platforms, driving pre-sales strategy, and ensuring regulatory compliance (CMS Rules 9115F, 57F). Recognized with multiple CEO Excellence Awards for delivering measurable business impact through innovative implementation methodologies and strategic client partnerships.
+}
+
+\resumesection{Core Competencies}
+\begin{itemize}
+    \item \textbf{Healthcare Platforms:} QNXT, Facets, HealthRules | \textbf{Cloud:} AWS (EC2, RDS, S3, API Gateway, CloudWatch), Azure
+    \item \textbf{Compliance \& Standards:} CMS Interop Rules (9115F, 57F), HIPAA, CAQH, FHIR, HL7, NCPDP, X12N, CCDA
+    \item \textbf{EDI Transactions:} 837/835/834/820/278/270/271/276/277/275/277RFAI/274
+    \item \textbf{Integration:} SOAP \& REST APIs, SFTP, MFT, MLLP, Apache ActiveMQ, Tibco
+    \item \textbf{Edifecs Suite:} XEngine, XEserver, Transaction Management, Operating Rules, FHIR Gateway, Claims Attachment
+    \item \textbf{Leadership:} Agile/Waterfall PMO, Vendor Management, Resource Planning, Stakeholder Engagement, RFP/RFI Strategy
+    \item \textbf{Technologies:} Java, JavaScript, Groovy, HTML, XSLT, XPath, XML/JSON, SAML, LDAP, OAuth, OIDC
+    \item \textbf{Data \& Analytics:} Tableau Server, SQL (SQL Server, Oracle), Data Governance
+\end{itemize}
+
+\resumesection{Professional Experience}
+\resumeentry{Senior Director - Implementation Services}
+{}
+{April 2025 -- Present}
+{Cotiviti, Utah, USA}
+\begin{itemize}
+    \item Direct \$35M+ portfolio across 40+ accounts serving non-profit, Blue Cross, and commercial health plans
+    \item Lead 60+ implementation specialists, project managers, architects, and business analysts delivering healthcare cloud solutions
+    \item Ensure CMS Interop Rule 57F compliance across all implementation lifecycles and client engagements
+    \item Standardized legacy-to-new platform data migration, reducing migration timelines by 20\%
+    \item Drive pre-sales strategy: RFP responses, implementation estimates, project plans, RACI matrices, risk analysis, and ROI modeling
+    \item Execute end-to-end contract negotiations, including SOW drafting and budget estimation
+    \item Partner with product, sales, and support leadership to align service delivery with strategic objectives
+    \item Conduct technical reviews ensuring implementation best practices and optimal performance
+\end{itemize}
+
+\entryspace
+
+\resumeentry{Director - Implementation Services}
+{}
+{July 2022 -- March 2025}
+{Edifecs, Washington, USA}
+\begin{itemize}
+    \item Managed \$20M+ portfolio across 25+ accounts, delivering end-to-end implementation and maintenance for nonprofit and commercial health plans
+    \item Delivered 50+ go-lives of Edifecs Transaction Management, Operating Rules, and FHIR Gateway solutions
+    \item Ensured CMS Interop Rule 9115F compliance (Patient Access, Provider Directory, Payer-to-Payer APIs) across all implementations
+    \item Led migration of 10+ accounts to SaaS platform, accelerating scalability and reducing infrastructure costs
+    \item Standardized implementation methodology, reducing average delivery timeline by 25\%
+    \item Designed centralized Payer-Provider onboarding hub, streamlining connectivity and reducing integration time
+    \item Established business operations framework for SaaS accounts, enabling scalable ongoing maintenance
+    \item Drove pre-sales success: RFP responses, risk assessments, implementation estimates, and ROI modeling
+    \item Mentored 40+ professionals to become SMEs in healthcare interoperability and Edifecs product suite
+    \item Presented quarterly KPI dashboards to C-level stakeholders, demonstrating strategic progress and operational excellence
+\end{itemize}
+
+\entryspace
+
+\resumeentry{Senior Solutions Architect}{}
+{April 2019 -- June 2022}
+{Edifecs, Washington, USA}
+\begin{itemize}
+    \item Architected 20+ FHIR interoperability solutions across diverse payer ecosystems, ensuring CMS compliance and scalability
+    \item Designed and deployed AWS SaaS platforms for CMS/FHIR Interoperability using EC2, RDS, API Gateway, CloudWatch, S3, and SFTP
+    \item Implemented FHIR frameworks for multiple Blue Cross plans, delivering compliant and scalable interoperability solutions
+    \item Engineered EDI gateway systems for core U.S. healthcare transactions (837, 835, 834, 27x) on Azure infrastructure
+    \item Developed REST/SOAP APIs enabling seamless payer-provider data exchange across enterprise networks
+    \item Managed and mentored 10+ consultants, building SME capabilities in healthcare interoperability and Edifecs products
+    \item Oversaw resource planning, allocation, and budgeting for multi-million dollar healthcare IT implementations
+    \item Authored strategic SOWs for FHIR, EDI, and operating rules initiatives, supporting successful contract execution
+    \item Partnered with engineering teams to drive product enhancements and resolve complex technical challenges
+\end{itemize}
+
+\entryspace
+
+\resumeentry{Senior Implementation Consultant}{}
+{November 2016 -- March 2019}
+{Edifecs, Washington, USA}
+\begin{itemize}
+    \item Delivered POCs for U.S. health plans in partnership with sales teams, accelerating deal conversions and revenue growth
+    \item Engineered real-time EDI workflows for 27x transactions achieving sub-2-second turnaround time
+    \item Designed environment architectures across development, testing, staging, and production for scalable client delivery
+    \item Deployed hosted environments with custom Tableau Server dashboards and Java-based enhancements
+    \item Collaborated with Architects and TPMs to define scalable integration architectures for complex healthcare implementations
+    \item Trained internal teams on Edifecs platforms, building product expertise and enabling client-specific customizations
+    \item Coordinated cross-functional onshore/offshore teams using Agile methodologies for timely project execution
+\end{itemize}
+
+\entryspace
+
+\resumeentry{Implementation Consultant}{}
+{January 2013 -- October 2016}
+{Edifecs, Chandigarh, India}
+\begin{itemize}
+    \item Implemented healthcare EDI transactions for leading U.S. health plans, enhancing interoperability and claims processing efficiency
+    \item Directed full-cycle B2B transaction implementation for Daman (UAE), aligning with regional compliance standards
+    \item Developed Java-based customizations and artifacts for robust healthcare data processing and EDI workflows
+    \item Designed transaction maps and routing logic, optimizing data flow for client-specific requirements
+    \item Analyzed and transformed healthcare data using SQL Server and Oracle, delivering actionable operational insights
+    \item Coordinated offshore/onshore Agile teams, optimizing delivery timelines and cross-functional collaboration
+    \item Provided post-implementation support ensuring seamless transitions to maintenance and sustained client satisfaction
+\end{itemize}
+
+\vspace{4pt}
+
+\resumesection{Awards \& Recognition}
+\begin{itemize}
+    \item \textbf{CEO Excellence Award (2024--2025):} Led major Blue Cross SaaS/cloud migration
+    \item \textbf{CEO Excellence Award (2022--2024):} Converted high-value pre-sales opportunities into signed contracts
+    \item \textbf{Outstanding Associate of the Year (2013--2016):} Recognized by CEO for exceptional performance
+    \item \textbf{Centre of Excellence (CoE) Recognition:} Led design and support of Edifecs core product architecture with engineering
+    \item \textbf{Multiple Spot Awards:} VP of Services recognition for implementation excellence and client engagement
+    \item \textbf{Customer Recognition:} Successful payer solutions across Blue, Commercial, Medicare, and Medicaid segments
+\end{itemize}
+
+\vspace{4pt}
+
+\resumesection{Education}
+
+\resumeentry{Master of Computer Applications (MCA)}
+{GPA: 4.8/5}
+{July 2010 -- May 2013}
+{Panjab University, India}
+
+\vspace{2pt}
+
+\resumeentry{Bachelor of Computer Applications (BCA)}
+{GPA: 4.5/5}
+{July 2007 -- May 2010}
+{Panjab University, India}
+
+\end{document}

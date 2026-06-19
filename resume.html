@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shinjani Goyal — Resume</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <style>
+    /* Page font fallback stack for consistent resume rendering */
+    body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    /* Action buttons only visible on screen, hidden when printing */
+    .print-actions { display:flex; gap:12px; justify-content:flex-end; margin:16px 0; }
+    @media print { .print-actions { display:none; } }
+  </style>
+</head>
+<body>
+  <div class="resume-sheet">
+    <!-- Print / PDF controls: do not display when the resume is printed -->
+    <div class="print-actions no-print">
+      <a href="index.html" class="badge">Back to Portfolio</a>
+      <button onclick="window.print()" class="badge">Print / Save as PDF</button>
+    </div>
+
+    <!-- Header section includes name, contact info, and current role -->
+    <header class="resume-header">
+      <div>
+        <div class="resume-name">SHINJANI GOYAL</div>
+        <div class="resume-contact">shinjanigoyalsg@gmail.com | +1 425-615-4767 | Folsom, CA</div>
+      </div>
+      <div class="text-right muted">Senior Director - Implementation Services</div>
+    </header>
+
+    <!-- Professional summary: update this overview to reflect your current role and priorities -->
+    <section>
+      <h4 class="section-title">Professional Summary</h4>
+      <p class="muted">Senior Director with 13+ years of expertise in healthcare technology, specializing in payer platform implementations, cloud transformation, and CMS Interop compliance. Proven track record managing $35M+ portfolios and leading 60+ cross-functional teams to deliver enterprise-scale FHIR/EDI solutions. Expert in architecting AWS/Azure SaaS platforms, driving pre-sales strategy, and ensuring regulatory compliance (CMS Rules 9115F, 57F). Recognized with multiple CEO Excellence Awards for delivering measurable business impact through innovative implementation methodologies and strategic client partnerships.</p>
+    </section>
+
+    <!-- Professional experience section: add or edit each role block for clarity -->
+    <section>
+      <h4 class="section-title">Professional Experience</h4>
+      <div>
+        <strong>Senior Director - Implementation Services</strong> — Cotiviti, Utah <span class="muted"> April 2025 — Present</span>
+        <ul>
+          <li>Direct $35M+ portfolio across 40+ accounts serving non-profit, Blue Cross, and commercial health plans</li>
+          <li>Lead 60+ implementation specialists, project managers, architects, and business analysts delivering healthcare cloud solutions</li>
+          <li>Ensure CMS Interop Rule 57F compliance across all implementation lifecycles and client engagements</li>
+          <li>Standardized legacy-to-new platform data migration, reducing migration timelines by 20%</li>
+          <li>Drive pre-sales strategy: RFP responses, implementation estimates, project plans, RACI matrices, risk analysis, and ROI modeling</li>
+        </ul>
+      </div>
+
+      <div>
+        <strong>Director - Implementation Services</strong> — Edifecs, Washington <span class="muted"> July 2022 — March 2025</span>
+        <ul>
+          <li>Managed $20M+ portfolio across 25+ accounts, delivering end-to-end implementation and maintenance for nonprofit and commercial health plans</li>
+          <li>Delivered 50+ go-lives of Edifecs Transaction Management, Operating Rules, and FHIR Gateway solutions</li>
+          <li>Ensured CMS Interop Rule 9115F compliance (Patient Access, Provider Directory, Payer-to-Payer APIs) across all implementations</li>
+          <li>Led migration of 10+ accounts to SaaS platform, accelerating scalability and reducing infrastructure costs</li>
+          <li>Standardized implementation methodology, reducing average delivery timeline by 25%</li>
+          <li>Mentored 40+ professionals to become SMEs in healthcare interoperability and Edifecs product suite</li>
+        </ul>
+      </div>
+
+      <div>
+        <strong>Senior Solutions Architect</strong> — Edifecs, Washington <span class="muted"> April 2019 — June 2022</span>
+        <ul>
+          <li>Architected 20+ FHIR interoperability solutions across diverse payer ecosystems, ensuring CMS compliance and scalability</li>
+          <li>Designed and deployed AWS SaaS platforms for CMS/FHIR Interoperability using EC2, RDS, API Gateway, CloudWatch, S3, and SFTP</li>
+          <li>Implemented FHIR frameworks for multiple Blue Cross plans, delivering compliant and scalable interoperability solutions</li>
+          <li>Engineered EDI gateway systems for core U.S. healthcare transactions (837, 835, 834, 27x) on Azure infrastructure</li>
+          <li>Developed REST/SOAP APIs enabling seamless payer-provider data exchange across enterprise networks</li>
+        </ul>
+      </div>
+
+      <div>
+        <strong>Senior Implementation Consultant</strong> — Edifecs, Washington <span class="muted"> November 2016 — March 2019</span>
+        <ul>
+          <li>Delivered POCs for U.S. health plans in partnership with sales teams, accelerating deal conversions and revenue growth</li>
+          <li>Engineered real-time EDI workflows for 27x transactions achieving sub-2-second turnaround time</li>
+          <li>Designed environment architectures across development, testing, staging, and production for scalable client delivery</li>
+          <li>Deployed hosted environments with custom Tableau Server dashboards and Java-based enhancements</li>
+        </ul>
+      </div>
+
+      <div>
+        <strong>Implementation Consultant</strong> — Edifecs, Chandigarh, India <span class="muted"> January 2013 — October 2016</span>
+        <ul>
+          <li>Implemented healthcare EDI transactions for leading U.S. health plans, enhancing interoperability and claims processing efficiency</li>
+          <li>Directed full-cycle B2B transaction implementation for Daman (UAE), aligning with regional compliance standards</li>
+          <li>Developed Java-based customizations and artifacts for robust healthcare data processing and EDI workflows</li>
+          <li>Analyzed and transformed healthcare data using SQL Server and Oracle, delivering actionable operational insights</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Education section: update institution names or degrees as needed -->
+    <section>
+      <h4 class="section-title">Education</h4>
+      <div>
+        <strong>Master of Computer Applications (MCA)</strong>, Panjab University — <span class="muted">July 2010 – May 2013</span>
+        <p class="muted">GPA: 4.8/5</p>
+      </div>
+      <div>
+        <strong>Bachelor of Computer Applications (BCA)</strong>, Panjab University — <span class="muted">July 2007 – May 2010</span>
+        <p class="muted">GPA: 4.5/5</p>
+      </div>
+    </section>
+
+    <!-- Core competencies section -->
+    <section>
+      <h4 class="section-title">Core Competencies</h4>
+      <p class="muted"><strong>Healthcare Platforms:</strong> QNXT, Facets, HealthRules | <strong>Cloud:</strong> AWS (EC2, RDS, S3, API Gateway, CloudWatch), Azure</p>
+      <p class="muted"><strong>Compliance & Standards:</strong> CMS Interop Rules (9115F, 57F), HIPAA, CAQH, FHIR, HL7, NCPDP, X12N, CCDA</p>
+      <p class="muted"><strong>EDI Transactions:</strong> 837/835/834/820/278/270/271/276/277/275/277RFAI/274</p>
+      <p class="muted"><strong>Integration:</strong> SOAP & REST APIs, SFTP, MFT, MLLP, Apache ActiveMQ, Tibco</p>
+      <p class="muted"><strong>Edifecs Suite:</strong> XEngine, XEserver, Transaction Management, Operating Rules, FHIR Gateway, Claims Attachment</p>
+      <p class="muted"><strong>Leadership:</strong> Agile/Waterfall PMO, Vendor Management, Resource Planning, Stakeholder Engagement, RFP/RFI Strategy</p>
+      <p class="muted"><strong>Technologies:</strong> Java, JavaScript, Groovy, HTML, XSLT, XPath, XML/JSON, SAML, LDAP, OAuth, OIDC</p>
+      <p class="muted"><strong>Data & Analytics:</strong> Tableau Server, SQL (SQL Server, Oracle), Data Governance</p>
+    </section>
+
+    <!-- Leadership section: keep this up to date with your latest mentorship and organizational impact -->
+    <section>
+      <h4 class="section-title">Awards & Recognition</h4>
+      <ul class="muted">
+        <li><strong>CEO Excellence Award (2024–2025):</strong> Led major Blue Cross SaaS/cloud migration</li>
+        <li><strong>CEO Excellence Award (2022–2024):</strong> Converted high-value pre-sales opportunities into signed contracts</li>
+        <li><strong>Outstanding Associate of the Year (2013–2016):</strong> Recognized by CEO for exceptional performance</li>
+        <li><strong>Centre of Excellence (CoE) Recognition:</strong> Led design and support of Edifecs core product architecture with engineering</li>
+        <li><strong>Multiple Spot Awards:</strong> VP of Services recognition for implementation excellence and client engagement</li>
+        <li><strong>Customer Recognition:</strong> Successful payer solutions across Blue, Commercial, Medicare, and Medicaid segments</li>
+      </ul>
+    </section>
+
+  </div>
+</body>
+</html>

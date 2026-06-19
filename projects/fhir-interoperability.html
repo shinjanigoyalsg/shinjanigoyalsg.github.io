@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FHIR & Interoperability Architecture | Shinjani Goyal</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <style>
+    body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    .print-actions { display:flex; gap:12px; justify-content:flex-end; margin:16px 0; }
+    @media print { .print-actions { display:none; } }
+    .content-section { margin: 24px 0; line-height: 1.6; color: #e2e8f0; }
+    .content-section h2 { font-size: 1.5rem; font-weight: bold; margin: 20px 0 12px; color: #3b82f6; }
+    .content-section p { margin: 12px 0; }
+    .content-section ul { margin: 12px 0; padding-left: 20px; }
+    .content-section li { margin: 8px 0; }
+  </style>
+</head>
+<body class="bg-[#0f172a] text-slate-200">
+  <div class="resume-sheet">
+    <div class="print-actions no-print">
+      <a href="../index.html" class="badge">Back to Portfolio</a>
+      <button onclick="window.print()" class="badge">Print / Save as PDF</button>
+    </div>
+
+    <header class="resume-header">
+      <div>
+        <div class="resume-name">FHIR & Interoperability Architecture</div>
+        <div class="resume-contact">Strategic initiative across major U.S. health plans</div>
+      </div>
+      <div class="text-right muted">Deep Dive Case Study</div>
+    </header>
+
+    <div class="content-section">
+      <h2>Overview</h2>
+      <p>Architected and deployed 20+ FHIR (Fast Healthcare Interoperability Resources) interoperability solutions across diverse payer ecosystems. These implementations enabled seamless data exchange between health plans, providers, and third-party systems while ensuring full compliance with CMS regulatory requirements.</p>
+    </div>
+
+    <div class="content-section">
+      <h2>Challenge</h2>
+      <ul>
+        <li>Health plans needed to expose patient data and provider directories via modern APIs per CMS mandate</li>
+        <li>Legacy monolithic systems made API-first architectures difficult</li>
+        <li>Ensuring data consistency, security (HIPAA), and performance at scale</li>
+        <li>Managing compliance with evolving CMS Interop Rules (9115F, 57F)</li>
+        <li>Training internal teams on FHIR standards and implementations</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Solution Architecture</h2>
+      <p><strong>AWS SaaS Platform:</strong></p>
+      <ul>
+        <li>API Gateway for request routing and rate limiting</li>
+        <li>EC2 instances for FHIR service microservices with auto-scaling</li>
+        <li>RDS (MySQL/PostgreSQL) for normalized FHIR data storage</li>
+        <li>S3 for bulk export operations and compliance audit trails</li>
+        <li>CloudWatch for monitoring and alerting</li>
+        <li>VPC with encrypted channels for provider connections</li>
+      </ul>
+      <p><strong>FHIR Modules Deployed:</strong></p>
+      <ul>
+        <li>Patient Access API (read-only access to patient medical records)</li>
+        <li>Provider Directory (searchable network of in-network providers)</li>
+        <li>Payer-to-Payer API (coordinated care and prior authorization data sharing)</li>
+        <li>Coverage & Formulary APIs (medication and plan coverage queries)</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Key Achievements</h2>
+      <ul>
+        <li><strong>20+ implementations</strong> deployed across Blue Cross plans, commercial, Medicare, and Medicaid</li>
+        <li><strong>100% CMS Rule 9115F compliance</strong> across all implementations</li>
+        <li><strong>Sub-500ms API response times</strong> for patient access queries at scale (100M+ patient records)</li>
+        <li><strong>40+ team members trained</strong> on FHIR standards, data mapping, and system operations</li>
+        <li><strong>Reduced time-to-market</strong> by standardizing implementation playbooks and reusable data models</li>
+        <li><strong>Zero data breaches</strong> through HIPAA-compliant encryption and access controls</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Technical Impact</h2>
+      <p><strong>Data Normalization:</strong> Built ETL pipelines to map proprietary health plan data models (QNXT, Facets) to FHIR standards, enabling multi-source data federation.</p>
+      <p><strong>Real-Time Sync:</strong> Implemented change-data-capture (CDC) mechanisms for real-time updates to provider networks, reducing directory stale data by 95%.</p>
+      <p><strong>Security & Compliance:</strong> Enforced OAuth 2.0 / OIDC for provider authentication, HIPAA audit logging, and encrypted data transmission.</p>
+    </div>
+
+    <div class="content-section">
+      <h2>Business Outcomes</h2>
+      <ul>
+        <li>Enabled seamless patient app integrations (MyChart, Epic, etc.)</li>
+        <li>Reduced regulatory risk through proactive CMS Rule compliance</li>
+        <li>Accelerated time-to-RFP by leveraging proven implementation patterns</li>
+        <li>Increased revenue through new API-driven revenue streams and partnerships</li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>

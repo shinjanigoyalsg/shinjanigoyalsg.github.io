@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EDI Gateway & Transaction Management | Shinjani Goyal</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <style>
+    body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    .print-actions { display:flex; gap:12px; justify-content:flex-end; margin:16px 0; }
+    @media print { .print-actions { display:none; } }
+    .content-section { margin: 24px 0; line-height: 1.6; color: #e2e8f0; }
+    .content-section h2 { font-size: 1.5rem; font-weight: bold; margin: 20px 0 12px; color: #3b82f6; }
+    .content-section p { margin: 12px 0; }
+    .content-section ul { margin: 12px 0; padding-left: 20px; }
+    .content-section li { margin: 8px 0; }
+  </style>
+</head>
+<body class="bg-[#0f172a] text-slate-200">
+  <div class="resume-sheet">
+    <div class="print-actions no-print">
+      <a href="../index.html" class="badge">Back to Portfolio</a>
+      <button onclick="window.print()" class="badge">Print / Save as PDF</button>
+    </div>
+
+    <header class="resume-header">
+      <div>
+        <div class="resume-name">EDI Gateway & Transaction Management</div>
+        <div class="resume-contact">Real-time processing of healthcare transactions at enterprise scale</div>
+      </div>
+      <div class="text-right muted">Deep Dive Case Study</div>
+    </header>
+
+    <div class="content-section">
+      <h2>Overview</h2>
+      <p>Engineered real-time EDI gateway systems processing core U.S. healthcare transactions (837, 835, 834, 27x) with sub-2-second turnaround times. Built centralized payer-provider onboarding hub serving 10+ health plans and 50,000+ provider organizations, streamlining connectivity and reducing integration time by 60%.</p>
+    </div>
+
+    <div class="content-section">
+      <h2>Transaction Types Supported</h2>
+      <ul>
+        <li><strong>837 (Claims):</strong> Medical and dental claim submissions from providers to health plans</li>
+        <li><strong>835 (Remittance):</strong> Payment and claims status advice from health plans to providers</li>
+        <li><strong>834 (Enrollment):</strong> Beneficiary enrollment and benefit information updates</li>
+        <li><strong>820 (Payment Order):</strong> Electronic funds transfer and payment information</li>
+        <li><strong>270/271 (Eligibility):</strong> Real-time eligibility inquiry and response</li>
+        <li><strong>276/277 (Claim Status):</strong> Claim status inquiry and response</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Architecture & Design</h2>
+      <p><strong>Message Ingestion:</strong></p>
+      <ul>
+        <li>SFTP endpoints for secure file uploads</li>
+        <li>HL7 MLLP (Minimal Lower Layer Protocol) for real-time TCP connections</li>
+        <li>REST APIs for modern systems (with backwards compatibility)</li>
+        <li>Format validation (X12, ASC X12N standards) with automated rejection of malformed messages</li>
+      </ul>
+      <p><strong>Processing Engine:</strong></p>
+      <ul>
+        <li>Apache ActiveMQ/Tibco message queuing for reliable delivery and ordering</li>
+        <li>Java-based transaction processors with high-throughput, low-latency design</li>
+        <li>XSLT and XPath for complex data transformation and enrichment</li>
+        <li>Operating rules engine (Edifecs XEngine) for business logic and validation</li>
+      </ul>
+      <p><strong>Routing & Delivery:</strong></p>
+      <ul>
+        <li>Intelligent routing based on transaction type, payer, provider, and geography</li>
+        <li>Batch and real-time delivery modes to accommodate different downstream systems</li>
+        <li>Retry logic with exponential backoff for transient failures</li>
+        <li>Dead-letter handling for transactions unable to be processed</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Onboarding Hub Innovation</h2>
+      <p>Designed centralized hub to reduce provider onboarding friction:</p>
+      <ul>
+        <li><strong>Single Connectivity Point:</strong> Providers connect once to hub instead of managing multiple connections to each health plan</li>
+        <li><strong>Standardized Formats:</strong> Hub handles format conversion, compliance with each plan's specific requirements</li>
+        <li><strong>Portal & Self-Service:</strong> Web interface for providers to manage credentials, monitor submissions, view reports</li>
+        <li><strong>Automated Testing:</strong> Pre-live testing environment and automated conformance test suite</li>
+        <li><strong>Reduced Time-to-Live:</strong> Average onboarding time reduced from 8 weeks to 3 weeks</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Performance & Scale</h2>
+      <ul>
+        <li><strong>Sub-2-second processing:</strong> 270/271 eligibility inquiries answered within 2 seconds</li>
+        <li><strong>High throughput:</strong> Processing 100,000+ transactions per day per health plan</li>
+        <li><strong>99.99% uptime:</strong> Redundant architectures with automatic failover</li>
+        <li><strong>Data integrity:</strong> Zero lost or corrupted transactions through transactional semantics</li>
+        <li><strong>Scalability:</strong> Linear scaling to handle 10x transaction volume growth</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Key Challenges Overcome</h2>
+      <p><strong>Legacy System Incompatibility:</strong> Developed adapters to connect with older health plan systems lacking modern APIs, ensuring backward compatibility while enabling modernization.</p>
+      <p><strong>Regulatory Complexity:</strong> Implemented strict HIPAA audit logging, encryption, and access controls; managed compliance with state-specific EDI requirements.</p>
+      <p><strong>Interoperability Issues:</strong> Debugged EDI format variations and provider-specific customizations; built flexibility into transaction processors to handle edge cases.</p>
+      <p><strong>High Availability:</strong> Architected multi-region deployments with cross-region replication and automated failover to ensure zero downtime during outages.</p>
+    </div>
+
+    <div class="content-section">
+      <h2>Business Impact</h2>
+      <ul>
+        <li><strong>Provider satisfaction:</strong> Simplified onboarding increased provider participation and willingness to electronically submit claims</li>
+        <li><strong>Cost reduction:</strong> Reduced manual handling and errors through automation and validation</li>
+        <li><strong>Revenue acceleration:</strong> Faster eligibility confirmation improved cash flow and claims processing efficiency</li>
+        <li><strong>Market differentiation:</strong> Robust EDI capabilities became key selling point for health plan consolidation deals</li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>
