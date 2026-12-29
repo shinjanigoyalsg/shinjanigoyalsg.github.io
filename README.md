@@ -18,6 +18,10 @@ Deploy to GitHub Pages:
 2. In repo settings -> Pages, select the `main` branch and `/ (root)` as the folder.
 3. Your site will be available at `https://<username>.github.io/<repo>`.
 
+## Interaction pattern rules
+
+The shared page script/styles implement: Dark Mode Swipe, Number Odometer, Text Decode, Drag Lift, Toast Stack, Swipe Actions, Checkmark Draw, Carousel Depth, and Delete Collapse. Preserve accessible controls, keyboard/reduced-motion behavior, persisted theme choice, and confirmation or undo for destructive actions.
+
 Notes:
 - `resume.html` is optimized for printing to PDF (use browser Print -> Save as PDF).
-- If you want a compiled PDF from `aj_resume.tex`, compile locally with `pdflatex aj_resume.tex` and add the PDF to the repo.
+- `sg_resume.tex` is the source resume document and can be compiled locally with `pdflatex sg_resume.tex`.

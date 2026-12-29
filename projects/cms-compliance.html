@@ -1,102 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>CMS Interop Rule 9115F Compliance | Shinjani Goyal</title>
-  <link rel="stylesheet" href="../assets/styles.css" />
-  <style>
-    body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
-    .print-actions { display:flex; gap:12px; justify-content:flex-end; margin:16px 0; }
-    @media print { .print-actions { display:none; } }
-    .content-section { margin: 24px 0; line-height: 1.6; color: #e2e8f0; }
-    .content-section h2 { font-size: 1.5rem; font-weight: bold; margin: 20px 0 12px; color: #3b82f6; }
-    .content-section p { margin: 12px 0; }
-    .content-section ul { margin: 12px 0; padding-left: 20px; }
-    .content-section li { margin: 8px 0; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CMS Interoperability Rules 9115F and 57F compliance case study by Shinjani Goyal.">
+  <title>CMS Interop Compliance | Shinjani Goyal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
 </head>
-<body class="bg-[#0f172a] text-slate-200">
-  <div class="resume-sheet">
-    <div class="print-actions no-print">
-      <a href="../index.html" class="badge">Back to Portfolio</a>
-      <button onclick="window.print()" class="badge">Print / Save as PDF</button>
-    </div>
-
-    <header class="resume-header">
-      <div>
-        <div class="resume-name">CMS Interop Rule 9115F Compliance</div>
-        <div class="resume-contact">Regulatory-driven implementation program across 25+ health plans</div>
+<body class="project-page">
+  <header class="project-nav"><nav class="project-nav-inner" aria-label="Main navigation"><a class="project-brand" href="../index.html#home">SHINJANI <span>GOYAL</span></a><div class="project-nav-links"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../resume.html">Resume</a></div></nav></header>
+  <main class="project-main">
+    <a class="project-back" href="../index.html#projects">&larr; Back to all projects</a>
+    <section class="project-hero">
+      <p class="project-kicker">Regulatory delivery / payer compliance</p>
+      <h1>CMS Interop <span>Rule Compliance</span></h1>
+      <p class="project-lede">End-to-end delivery of CMS Interoperability Rules 9115F and 57F across Blue Cross and commercial health plans with zero missed regulatory deadlines.</p>
+      <div class="cs-kpi-grid" aria-label="Key project metrics">
+        <div><span>Rules</span><strong>CMS 9115F &amp; 57F</strong></div>
+        <div><span>Deliveries</span><strong>50+ go-lives</strong></div>
+        <div><span>Efficiency</span><strong>&minus;25% delivery time</strong></div>
       </div>
-      <div class="text-right muted">Deep Dive Case Study</div>
-    </header>
+    </section>
 
-    <div class="content-section">
-      <h2>Regulatory Context</h2>
-      <p>The CMS Interoperability and Patient Access Rule (21st Century Cures Act) mandated three critical API capabilities by December 2022. Shinjani led the implementation strategy and execution across multiple Blue Cross plans, ensuring timely compliance and avoiding regulatory penalties.</p>
+    <section class="cs-grid" aria-label="Case study overview">
+      <article>
+        <h2>01 &middot; Challenge</h2>
+        <p>Health plans faced tight federal deadlines to stand up Patient Access APIs, Provider Directory services, and Payer-to-Payer workflows across complex, siloed legacy environments.</p>
+      </article>
+      <article>
+        <h2>02 &middot; Architecture</h2>
+        <p>Established standardized compliance playbooks, automated validation checkpoints, and reusable API templates integrating Edifecs FHIR Gateway with core payer systems.</p>
+      </article>
+      <article>
+        <h2>03 &middot; Outcome</h2>
+        <p>Achieved 100% CMS compliance across 50+ go-lives while reducing average implementation timelines by 25% and lowering audit risk for executive stakeholders.</p>
+      </article>
+    </section>
+
+    <section class="cs-flow" aria-label="Architecture flow">
+      <div class="cs-flow-step"><span>Stage 1</span><strong>Mandate Gap Audit</strong></div>
+      <div class="cs-flow-step"><span>Stage 2</span><strong>API &amp; Rule Blueprint</strong></div>
+      <div class="cs-flow-step"><span>Stage 3</span><strong>Automated Testing</strong></div>
+      <div class="cs-flow-step"><span>Stage 4</span><strong>50+ Compliant Go-Lives</strong></div>
+    </section>
+
+    <aside class="cs-tradeoff" aria-label="Key trade-offs and implementation notes">
+      <strong>Key Trade-Offs &amp; Implementation Notes</strong>
+      Prioritized phased API rollouts (Patient Access and Directory first, followed by Payer-to-Payer) so plans met federal milestones on schedule while stabilizing data quality.
+    </aside>
+
+    <div class="cs-ai-bar">
+      <span>✦ Want the short version?</span>
+      <a href="../index.html#projects">Explore all projects</a>
+      <a href="../resume.html">View full resume</a>
     </div>
 
-    <div class="content-section">
-      <h2>Three Core API Requirements</h2>
-      <ul>
-        <li><strong>Patient Access API:</strong> Provide patients HIPAA-compliant access to their medical records without administrative friction</li>
-        <li><strong>Provider Directory API:</strong> Maintain searchable network of in-network providers, specialists, and facilities with real-time updates</li>
-        <li><strong>Payer-to-Payer API:</strong> Enable seamless coordinated care and prior authorization data sharing with other payers</li>
-      </ul>
-    </div>
-
-    <div class="content-section">
-      <h2>Implementation Approach</h2>
-      <p><strong>Phase 1: Assessment & Planning</strong></p>
-      <ul>
-        <li>Conducted compliance gap analysis across legacy systems (QNXT, Facets)</li>
-        <li>Designed FHIR data mapping and endpoint architecture</li>
-        <li>Developed implementation timelines and risk mitigation strategies</li>
-      </ul>
-      <p><strong>Phase 2: Development & Testing</strong></p>
-      <ul>
-        <li>Built OAuth 2.0 / OIDC authentication mechanisms</li>
-        <li>Implemented HIPAA-compliant data access controls and audit logging</li>
-        <li>Created conformance test suites for CMS validation</li>
-        <li>Conducted security penetration testing and compliance reviews</li>
-      </ul>
-      <p><strong>Phase 3: Deployment & Certification</strong></p>
-      <ul>
-        <li>Deployed APIs to production with gradual roll-out</li>
-        <li>Registered endpoints with CMS and health information networks</li>
-        <li>Achieved CMS compliance certification across all implementations</li>
-      </ul>
-    </div>
-
-    <div class="content-section">
-      <h2>Key Deliverables</h2>
-      <ul>
-        <li><strong>25+ go-lives</strong> of Patient Access APIs across Blue Cross, commercial, Medicare, Medicaid segments</li>
-        <li><strong>Standardized Provider Directory</strong> with 50M+ provider records, updated daily</li>
-        <li><strong>Payer-to-Payer network</strong> connecting 8+ regional and national plans for care coordination</li>
-        <li><strong>Compliance documentation</strong> including architecture diagrams, security assessments, audit trails</li>
-        <li><strong>40+ trained staff</strong> able to support and maintain systems through ongoing changes</li>
-      </ul>
-    </div>
-
-    <div class="content-section">
-      <h2>Technical Challenges Overcome</h2>
-      <p><strong>Legacy System Integration:</strong> Extracted structured data from monolithic systems lacking API capabilities by implementing custom extractors and CDC mechanisms.</p>
-      <p><strong>Data Quality:</strong> Addressed inconsistent provider data across systems through Master Data Management (MDM) and reconciliation algorithms.</p>
-      <p><strong>Scalability:</strong> Engineered high-availability architectures to handle peak loads during flu season and patient surge events.</p>
-      <p><strong>Regulatory Interpretation:</strong> Worked with legal and compliance teams to interpret evolving CMS guidance and updated implementations accordingly.</p>
-    </div>
-
-    <div class="content-section">
-      <h2>Business & Regulatory Impact</h2>
-      <ul>
-        <li><strong>Zero regulatory penalties</strong> — all implementations met CMS deadline</li>
-        <li><strong>Enhanced reputation</strong> — early compliance signaled market leadership</li>
-        <li><strong>Patient engagement boost</strong> — direct API access increased patient app adoption by 35%</li>
-        <li><strong>Competitive moat</strong> — robust interoperability capabilities became core sales differentiator</li>
-      </ul>
-    </div>
-
-  </div>
+    <nav class="project-pager" aria-label="Other projects"><a href="fhir-interoperability.html">&larr; FHIR Interoperability</a><a href="cloud-transformation.html">Cloud Transformation &rarr;</a></nav>
+  </main>
+  <footer class="project-footer"><div class="project-footer-inner"><span>Shinjani Goyal &middot; Healthcare Technology Executive</span><a class="project-back" href="mailto:shinjanigoyalsg@gmail.com">Get in touch</a></div></footer>
+  <script src="../assets/script.js"></script>
 </body>
 </html>
